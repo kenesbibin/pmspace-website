@@ -81,7 +81,7 @@ export default function FreeToolsPage() {
 
           {/* Free tools grid */}
           <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {FREE_TOOLS.map((tool) => {
+            {FREE_TOOLS.filter((tool) => tool.href !== "/tools/cad-pdf-extractor/").map((tool) => {
               const Icon = tool.icon;
               return (
                 <Link
